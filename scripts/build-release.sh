@@ -9,6 +9,9 @@ if [ -z "$VERSION" ]; then
   exit 1
 fi
 
+echo "==> 先执行标准 App 构建与签名（v${VERSION}）"
+"$ROOT/scripts/build-app.sh"
+
 ARCH="$(lipo -archs "$ROOT/gui/target/release/seco-gui" 2>/dev/null || true)"
 case "$ARCH" in
   *arm64* ) ARCH_LABEL="arm64" ;;
@@ -21,9 +24,6 @@ STAGE="$PKG_DIR/dmg-staging"
 DMG="$PKG_DIR/SecoNext-${VERSION}-macos-${ARCH_LABEL}.dmg"
 ZIP="$PKG_DIR/SecoNext-${VERSION}-macos-${ARCH_LABEL}.zip"
 SUMS="$PKG_DIR/SHA256SUMS.txt"
-
-echo "==> 先执行标准 App 构建与签名（v${VERSION}, ${ARCH_LABEL}）"
-"$ROOT/scripts/build-app.sh"
 
 APP="$ROOT/build/SecoNext.app"
 rm -rf "$PKG_DIR"
