@@ -1,9 +1,17 @@
 # SecoNext 开发日志
 
+## 2026-12-31 · 规范开发日志环境记录格式
+
+- Model：Kimi K3.2 Flash · thinking_effort=40
+- Harness：Kimi Chat 云端沙箱
+
+- 压缩汇总条目原有的 Model/Harness（`Kimi K3.2 Flash · High` / `Kimi Code Desktop 1.8.1`）保留为该汇总条目自身的记录，不外推为各压缩子阶段共同的环境，也不拆写无依据的子阶段环境。
+- 汇总条目正文与整理说明保持原样；后续新增日志在文件一级标题正下方新增带 `Model`、`Harness` 的独立条目。
+
 ## 开发历程压缩汇总（2026-12-25 至 2026-12-28）
 
-Model：Kimi K3.2 Flash · High
-Harness：Kimi Code Desktop 1.8.1
+- Model：Kimi K3.2 Flash · High
+- Harness：Kimi Code Desktop 1.8.1
 
 本文件由项目早期多次分段开发日志合并压缩而成（历史分段细节可在本地保留的 Git 历史备份中查阅）。当前仓库为新建立的私有仓库 `https://github.com/CoolingRabbit/seconext`，采用全新初始提交，不携带早期提交历史；软件版本 `0.6.1`，MIT 许可证。项目定位已收敛为：**仅支持华为 SSL VPN、仅保留「无感系统代理」一种工作模式**的原生 macOS 客户端（Rust + GPUI），替代在 Apple Silicon 上因 kext 与 x86_64 架构无法运行的旧版华为 SecoClient 7.0.2.26。
 
